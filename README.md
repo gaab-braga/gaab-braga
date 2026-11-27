@@ -54,7 +54,7 @@ de dados cadastrais.
 ---
 
 **Stack:** SQL · Python (pandas, scikit-learn, XGBoost) · Power BI (DAX) · PostgreSQL · FastAPI ·
-Docker · GitHub Actions · LLMs (Gemini, OpenAI, Claude) · agentes de IA · Excel e VBA
+Docker · GitHub Actions · LLMs (Gemini, OpenAI, Claude) · agentes de IA · Power Automate · Excel e VBA
 
 **Como trabalho:** prova antes de entrega. Toda automação tem teste que falha quando o resultado
 diverge da fonte oficial, e toda decisão fica documentada para a área.
