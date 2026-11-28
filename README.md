@@ -1,6 +1,6 @@
 # Gabriel Braga
 
-**Analista de Dados · Automação e IA Generativa · Risco de Crédito · Python, SQL e Power BI**
+**Data Scientist · Machine Learning e IA Generativa · Risco de Crédito · Python, SQL e Power BI**
 
 Desenvolvo soluções de **automação, análise de dados e IA** que aumentam a eficiência e a qualidade
 das entregas. Hoje, em FP&A, transformo processos manuais em Excel em **pipelines automatizados e
@@ -17,13 +17,13 @@ com autonomia e documentação que outra pessoa consegue continuar.
 
 - **[credit-risk-pipeline](https://github.com/gaab-braga/credit-risk-pipeline)**: modelo de
   **risco de crédito** para associados de uma **cooperativa** (inadimplência de 90+ dias em 6 meses).
-  Extração e **integração de dados em SQL** (`JOIN`, `ROW_NUMBER`, `LAG`), limpeza com pandas e
+  **Feature engineering em SQL** (`JOIN`, `ROW_NUMBER`, `LAG`), limpeza com pandas e
   pipeline do scikit-learn sem vazamento. No teste: **AUC 0,795, Gini 0,591, KS 0,442**. Base
   sintética com problemas de qualidade plantados e um gabarito para provar a limpeza.
 - **[aml-transaction-monitoring](https://github.com/gaab-braga/aml-transaction-monitoring)**:
-  monitoramento de lavagem de dinheiro em **5 milhões de transações** (base pública IBM). XGBoost
-  com validação temporal: **PR-AUC 0,389** e, com 5% de falso positivo, o modelo encontra **81%** dos
-  casos. Produto analítico com **API em FastAPI, Docker e CI** com testes.
+  monitoramento de lavagem de dinheiro em **5 milhões de transações** (base pública IBM, 0,1% de
+  positivos). Features de rede e de janelas de tempo, XGBoost com Optuna e **validação temporal**,
+  calibração e threshold pelo custo de cada erro. Produto analítico com **API em FastAPI, Docker e CI**.
 
 ### IA generativa e agentes de IA
 
@@ -44,7 +44,8 @@ com autonomia e documentação que outra pessoa consegue continuar.
 - **[hr-attrition-analytics](https://github.com/gaab-braga/hr-attrition-analytics)**: indicadores de
   turnover, modelos validados e **dashboard** interativo em Dash.
 
-**Na empresa** (repositórios privados, sem dados): automatizei a DRE gerencial com um pipeline em
+**Na empresa** (repositórios privados, sem dados): mantenho em produção o **modelo preditivo de churn**
+dos segurados, cujas ações reduziram o cancelamento em **15%**; automatizei a DRE gerencial com um pipeline em
 Python que reconcilia com a planilha oficial célula a célula e publica no **Power BI** com
 drill-through, protegido por mais de 600 testes automatizados; automatizei os arquivos de carga dos
 rateios num sistema de planejamento financeiro, com um simulador que confere o resultado ao centavo;
